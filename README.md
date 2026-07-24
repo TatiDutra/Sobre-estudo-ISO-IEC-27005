@@ -1,4 +1,3 @@
-# Sobre-estudo-ISO-IEC-27005
 # ISO/IEC 27005: da versão 2018 para 2022 — o que mudou na gestão de riscos de segurança da informação
 
 > **TL;DR:** a ISO/IEC 27005 não teve uma revisão em 2026. A versão vigente é a **ISO/IEC 27005:2022** (no Brasil, ABNT NBR ISO/IEC 27005:2023), que substituiu a versão de 2018 (ABNT NBR ISO/IEC 27005:2019). Em 2026 quem foi atualizada foi a **ISO/IEC 27000**, o documento de visão geral e vocabulário da família 27000 — não a 27005 em si. Este post compara as duas versões da 27005 e explica por que a mudança importa na prática.
